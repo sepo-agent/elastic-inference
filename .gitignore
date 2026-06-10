@@ -5,4 +5,5 @@ __pycache__/
 logs/
 results/
 *.log
-
+.agent/dist/
+.agent/node_modules/
